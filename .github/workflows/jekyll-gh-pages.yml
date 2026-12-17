@@ -1,0 +1,5 @@
+title: Sindhnomics
+description: Open-source data, research, and analysis on the economy of Sindh, Pakistan.
+baseurl: "/sindhnomics" # Change to "" if using a custom domain
+url: "https://github.io"
+markdown: kramdown
